@@ -553,7 +553,8 @@ module tb;
     rst = 0;
 
     en = 1;
-    @(posedge clk);
+    //@(posedge clk);
+    #(1*`CYCLE_TIME);
     en = 0;
 
     wait(done);
